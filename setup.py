@@ -1,4 +1,4 @@
-"""Build extension for compiling Cython"""
+"""Build Cython extensions"""
 import os
 #from pathlib import Path
 from os.path import join
