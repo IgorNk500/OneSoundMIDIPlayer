@@ -21,9 +21,9 @@ CYTHON_INCLUDES       = [
 
 # Optimization compile arguments
 if os.name == 'nt':  # Windows (MSVC)
-    CYTHON_COMPILE_ARGS = ['/O2', '/Oi', '/Ot', '/arch:AVX2']
+    CYTHON_COMPILE_ARGS = ['/std:c++17']
 else:  # Linux / macOS (GCC / Clang)
-    CYTHON_COMPILE_ARGS = ['-O2', '-march=native', '-ffast-math']
+    CYTHON_COMPILE_ARGS = ['-std=c++17']
 
 '''
 def find_pyx(base_dir) -> list[Extension]:
