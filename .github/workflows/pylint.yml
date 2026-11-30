@@ -1,4 +1,5 @@
-name: PyLint
+name: Lint with PyLint
+run-name: Linting with PyLint...
 
 on: [push, pull_request]
 
